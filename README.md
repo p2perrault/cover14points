@@ -9,7 +9,7 @@ theorem fourteen_points (S : Finset ℂ) (hS : S.card ≤ 14) :
 ```
 
 (the centres `C` are at mutual distance at least 2, so the closed unit disks have pairwise disjoint
-interiors, and they cover `S`). This is σ₂ ≥ 14 in the notation of the paper.
+interiors, and they cover `S`). This is σ₂ ≥ 14 in the notation of https://arxiv.org/pdf/2401.15821.
 
 ## Structure
 
